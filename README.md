@@ -8,7 +8,11 @@ Each blocked ad gets a single phrase, picked at random from the list.
 
 The idea is from a blog post I wrote in 2015 (and never got around to building): [_They Live adblock mode_](https://proceduralgraphics.blogspot.com/2015/04/they-live-adblock-mode.html).
 
-Now on [YouTube - Fireship 10 weird OSS projects you need right now...](https://www.youtube.com/watch?v=qPuzWFvRajk&t=137s) - 
+## As Seen on
+
+[Hacker News](https://news.ycombinator.com/item?id=48102700)
+
+[YouTube - Fireship 10 weird OSS projects you need right now...](https://www.youtube.com/watch?v=qPuzWFvRajk&t=137s) - 
 
 ## Screenshot
 
